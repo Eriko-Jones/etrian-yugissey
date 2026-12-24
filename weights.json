@@ -1,0 +1,135 @@
+{
+  "card_categories": {
+    "labyrinth_explorers": {
+      "name": "Labyrinth Explorers",
+      "kind": "narrow",
+      "cards": [
+        201000010,
+        201000015,
+        201000001,
+        201000005,
+        201000006,
+        201000009,
+        201000003,
+        201000002,
+        201000008,
+        201000004,
+        201000007,
+        201000019,
+        201000016,
+        201000014,
+        201000012,
+        201000013,
+        201000017
+      ],
+      "filter": {
+        "kinds": [
+          "monster"
+        ]
+      },
+      "ceiling": 5
+    }
+  },
+  "relic_themes": {
+    "explorers_bond": [
+      {
+        "categories": [
+          "labyrinth_explorers"
+        ],
+        "kind": "narrow"
+      }
+    ],
+    "hurried_preparations": [
+      {
+        "categories": [
+          "labyrinth_explorers"
+        ],
+        "kind": "narrow"
+      }
+    ],
+    "labyrinth_expedition": [
+      {
+        "categories": [
+          "labyrinth_explorers"
+        ],
+        "kind": "narrow"
+      }
+    ],
+    "shillekas_goods": [
+      {
+        "categories": [
+          "labyrinth_explorers"
+        ],
+        "kind": "narrow"
+      }
+    ],
+    "patch_up": [
+      {
+        "categories": [
+          "labyrinth_explorers"
+        ],
+        "kind": "narrow"
+      }
+    ],
+    "cursed_foe": [
+      {
+        "categories": [
+          "labyrinth_explorers"
+        ],
+        "kind": "narrow"
+      }
+    ]
+  },
+  "loadout_relics": {
+    "0:0": [
+      "black_chaos_rite",
+      "boss_monster",
+      "court_audience",
+      "dark",
+      "eclipse",
+      "magicians_bond",
+      "master_and_apprentice",
+      "ritual_archive",
+      "silent_rite",
+      "tribute",
+      "tribute_free"
+    ]
+  },
+  "relics": {
+    "shillekas_goods": {
+      "weight": 1.2
+    }
+  },
+  "shop_categories": {
+    "Labyrinth Explorer": {
+      "only_cards": true,
+      "name": "Labyrinth Explorers",
+      "add_cards": [
+        201000010,
+        201000017,
+        201000015,
+        201000001,
+        201000003,
+        201000009,
+        201000006,
+        201000005,
+        201000002,
+        201000008,
+        201000004,
+        201000007,
+        201000012,
+        201000014,
+        201000016,
+        201000019,
+        201000013
+      ],
+      "relics": [
+        "explorers_bond",
+        "hurried_preparations",
+        "labyrinth_expedition",
+        "shillekas_goods",
+        "patch_up"
+      ]
+    }
+  }
+}

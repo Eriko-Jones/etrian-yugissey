@@ -1,0 +1,27 @@
+{
+  "add": [
+    {
+      "name": "Guildmaster",
+      "key": "girumasu",
+      "sprite": "characters/girumasu.png",
+      "background": "characters/girumasu-background.png",
+      "cards": [
+        "Labyrinth Explorer  - Landsknecht",
+        "Keep Fighting!",
+        "Labyrinth Explorer - Ronin",
+        "Labyrinth Explorer - Protector"
+      ],
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "pack": "MOD-ETR",
+      "starting_packs": [
+        "character",
+        "character",
+        "JP-307",
+        "JP-DL4"
+      ],
+      "loadout_name": "Adventurers of Etria",
+      "starting_relic": "labyrinth_expedition"
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "add": [
+    {
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1700,
+      "defense": 1500,
+      "id": 201000001,
+      "folder": "Monsters",
+      "name": "Labyrinth Explorer  - Landsknecht",
+      "desc": "If this card is Summoned or flipped face-up: place 4 TP Counters on this card (max. 4). Once per turn, you can activate one of the following effects:\n● Remove 2 TP Counters from this card; it can make up to 3 attacks on monsters this turn.\n● Remove 2 TP Counters from this card; it gains 300 ATK and deals piercing battle damage until the End Phase.",
+      "archetypes": [
+        "Labyrinth Explorer"
+      ],
+      "strings": [
+        "Summon Trigger",
+        "Use TP",
+        "This card can make up to 3 attacks on monsters this turn.",
+        "This card gains 300 ATK and deals piercing battle damage until the End Phase."
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 800,
+      "defense": 2100,
+      "folder": "Monsters",
+      "id": 201000002,
+      "name": "Labyrinth Explorer - Protector",
+      "desc": "If this card is Summoned or flipped face-up: place 4 TP Counters on this card (max. 4) and change it to Defense Position. While this card has a TP Counter, your opponent cannot attack \"Labyrinth Explorer\" monsters you control other than this card. Once per turn: if a \"Labyrinth Explorer\" monster you control would be destroyed by battle or an opponent's card effect: you can remove 2 TP Counters from this card instead.",
+      "archetypes": [
+        "Labyrinth Explorer"
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Spellcaster",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 500,
+      "defense": 500,
+      "folder": "Monsters",
+      "id": 201000003,
+      "name": "Labyrinth Explorer - Medic",
+      "desc": "If this card is Summoned or flipped face-up: place 6 TP Counters on this card (max. 6). Once per turn, you can activate one of the following effects:\n● Remove 1 TP Counter from this card; gain 500 LP.\n● Remove 2 TP Counters from this card; your \"Labyrinth Explorer\" monsters gain 1000 DEF until the end of your opponent's next turn.\n● Remove 4 TP Counters from this card; Special Summon a \"Labyrinth Explorer\" monster from your GY, except \"Labyrinth Explorer - Medic\".",
+      "archetypes": [
+        "Adventurer of Etria"
+      ],
+      "strings": [
+        "Trigger",
+        "Use TP",
+        "Gain 500 LP",
+        "Your \"Labyrinth Explorer\" monsters gain 1000 DEF until the end of your opponent's next turn.",
+        "Special Summon a \"Labyrinth Explorer\" monster from your GY, except \"Labyrinth Explorer - Medic\"."
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 5,
+      "atk": 1900,
+      "defense": 1000,
+      "folder": "Monsters",
+      "id": 201000004,
+      "name": "Labyrinth Explorer - Survivalist",
+      "desc": "If this card is Summoned or flipped face-up: place 4 TP Counters on this card (max. 4). Once per turn, you can activate one of the following effects:\n● Remove 2 TP Counters from this card; roll a six-sided die and apply the following effect depending on the result.\n1 or 2: Destroy 1 monster your opponent controls.\n3, 4 or 5: Destroy 1 Spell/Trap your opponent controls.\n6: Destroy up to 2 cards your opponent controls (min. 1).\n● Remove 4 TP Counters from this card; during your opponent's second Standby Phase after this effect resolves: destroy all face-up monsters your opponent controls. You can't activate this effect of \"Labyrinth Explorer - Survivalist\" until your opponent's third End Phase after resolving.",
+      "strings": [
+        "Trigger",
+        "Use TP",
+        "Roll a 6-sided die and apply the effect according to the result.",
+        "At the start of your opponent's second Standby Phase after this effect resolves: destroy all face-up monsters your opponent controls."
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Spellcaster",
+      "attribute": "DARK",
+      "level": 4,
+      "atk": 1200,
+      "defense": 700,
+      "folder": "Monsters",
+      "id": 201000005,
+      "name": "Labyrinth Explorer - Alchemist",
+      "desc": "If this card is Summoned or flipped face-up: place 6 TP Counters on this card (max. 6). Once per turn, you can remove any number of TP counters from this card; inflict damage to you opponent equal to the number of counters removed x 100. Once per turn, if your \"Labyrinth Explorer\" monster destroys an opponent's monster by battle or card effect: place 1 TP Counter on this card. During your End Phase: place 2 TP Counters on this card.",
+      "strings": [
+        "Summon Trigger",
+        "Burn",
+        "Destroyed monster TP",
+        "End Phase TP"
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Warrior",
+      "attribute": "DARK",
+      "level": 4,
+      "atk": 1600,
+      "defense": 1200,
+      "folder": "Monsters",
+      "id": 201000006,
+      "name": "Labyrinth Explorer - Dark Hunter",
+      "desc": "If this card is Summoned or flipped face-up: place 4 TP Counters on this card (max. 4). Once per turn, you can activate one of the following effects:\n● Remove 1 TP Counter from this card, then target 1 monster your opponent controls: change its battle position.\n● Remove 3 TP Counters from this card, then target 1 face-up monster your opponent controls: it cannot attack or change its battle position, and its effects are negated while you control this face-up card.\nWhile you control this face-up card, monsters your opponent controls lose 200 ATK/DEF during the Battle Phase.",
+      "strings": [
+        "Summon Trigger",
+        "Use TP",
+        "Target 1 monster your opponent controls: change its battle position.",
+        "Target 1 face-up monster your opponent controls: it cannot attack or change its battle position, and its effects are negated"
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Spellcaster",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 700,
+      "defense": 500,
+      "folder": "Monsters",
+      "id": 201000007,
+      "name": "Labyrinth Explorer - Troubadour",
+      "desc": "If this card is Summoned or flipped face-up: place 6 TP Counters on this card (max. 6). Once per turn, you can activate one of the following effects:\n● Remove 2 TP Counters from this card; \"Labyrinth Explorer\" monsters you control gain 200 ATK/DEF (max. 1000), while you control this face-up card.\n● Remove 2 TP Counters from this card; place 1 TP counter on each other \"Labyrinth Explorer\" monster you control.\n● Remove 4 TP Counters from this card; add 1 \"Labyrinth Explorer\" card, or 1 card that mentions it, from your Deck to your hand, except \"Labyrinth Explorer - Troubadour\".",
+      "strings": [
+        "Summon Trigger",
+        "Use TP",
+        "\"Labyrinth Explorer\" monsters you control gain 200 ATK/DEF (max. 1000)",
+        "Place 1 TP counter on each other \"Labyrinth Explorer\" monster you control.",
+        "Add 1 \"Labyrinth Explorer\" card, or 1 card that mentions it, from your Deck to your hand"
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Warrior",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 2300,
+      "defense": 1700,
+      "folder": "Monsters",
+      "id": 201000008,
+      "name": "Labyrinth Explorer - Ronin",
+      "desc": "2 \"Labyrinth Explorer\" monsters, including a Warrior\nIf this card attacks a Defense Position monster, inflict piercing battle damage. If this card is Summoned or flipped face-up: place 4 TP Counters on this card (max. 4). Once per turn, you can activate one of the following effects:\n● Remove 2 TP Counters from this card; its original ATK becomes 3200.\n● (Quick Effect) When your opponent activates a monster effect, you can remove 1 TP Counter from this card; negate the activation, and if you do, destroy that card.\nDuring your End Phase: Remove 1 TP Counter from this card. If you can't, destroy this card.",
+      "strings": [
+        "Summon trigger",
+        "ATK buff",
+        "Negate the activation, and if you do, destroy that card.",
+        "End Phase TP cost"
+      ]
+    },
+    {
+      "type": "Fusion Monster",
+      "race": "Spellcaster",
+      "attribute": "DARK",
+      "level": 7,
+      "atk": 2000,
+      "defense": 2000,
+      "folder": "Monsters",
+      "id": 201000009,
+      "name": "Labyrinth Explorer - Hexer",
+      "desc": "2 \"Labyrinth Explorer\" monsters, including a Spellcaster\nIf this card is Summoned or flipped face-up: Place 6 TP Counters on this card (max. 6). Once per turn, you can activate one of the following effects:\n● Remove 2 TP Counters from this card; change all monsters your opponent controls to face-down Defense Position. They cannot change their battle positions until the end of your opponent's next turn.\n● (Quick Effect): During your opponent's Battle Phase, when a monster declares an attack, you can remove 2 TP Counters from this card; change the attack target to another monster on the field.\n● (Quick Effect): When your opponent activates a Spell/Trap Card, you can remove 2 TP Counters from this card; negate the activation, and if you do, destroy it.\nDuring your End Phase: Remove 1 TP Counter from this card. If you can't, destroy this card.",
+      "strings": [
+        "Summon trigger",
+        "Change all monsters your opponent controls to face-down Defense Position.",
+        "Change the attack target to another monster on the field.",
+        "When your opponent activates a Spell/Trap Card, you can remove 3 TP Counters from this card; negate the activation, and if you do, destroy it.",
+        "End Phase TP cost"
+      ]
+    },
+    {
+      "type": "Trap Card",
+      "race": "Normal",
+      "folder": "Spells/Traps",
+      "id": 201000010,
+      "name": "Emergency Escape!",
+      "desc": "When your opponent declares an attack while you control a \"Labyrinth Explorer\" monster: Return all \"Labyrinth Explorer\" monsters you control to the hand, and if you do, negate the attack and end the Battle Phase. During the End Phase of this turn: Special Summon as many \"Labyrinth Explorer\" monsters from your hand as possible, up to the number of monsters that left the field by this effect."
+    },
+    {
+      "type": "Token",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 3,
+      "atk": 1600,
+      "defense": 1000,
+      "folder": "Monsters",
+      "id": 201000011,
+      "name": "Mole Token",
+      "desc": "Special Summoned by the effect of \"Monsters Appeared!\""
+    },
+    {
+      "type": "Spell Card",
+      "race": "Field",
+      "folder": "Spells/Traps",
+      "id": 201000012,
+      "name": "The City of Etria",
+      "desc": "\"Labyrinth Explorer\" monsters you control gain the following effect:\n● Once per turn (Quick Effect): You can activate this effect if TP Counters have been removed from this card and it now has none; return this card to the hand.\nOnce per turn, at the start of your Draw Phase: you can add a \"Labyrinth Explorer\" card or a card that mentions it, from your deck to your hand instead of conducting your normal draw. Once per turn, if a \"Labyrinth Explorer\" monster returns from the field to your hand: you can Special Summon a \"Labyrinth Explorer\" monster with a different name from your hand. You can only use this effect of \"The City of Etria\" once per turn.",
+      "strings": [
+        "Return to the hand",
+        "Add a card to your hand",
+        "Special Summon a \"Labyrinth Explorer\" monster"
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Continuous",
+      "folder": "Spells/Traps",
+      "id": 201000013,
+      "name": "The Rooster Inn",
+      "desc": "When this card is activated: You can target 1 \"Labyrinth Explorer\" monster you control; place TP Counters on it, up to its max. During your Standby Phase: Place 1 TP Counter on each \"Labyrinth Explorer\" monster you control.",
+      "strings": [
+        "Place Counters"
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "folder": "Spells/Traps",
+      "id": 201000014,
+      "name": "Muster Your Party!",
+      "desc": "You can only activate this card if your opponent controls more cards than you do. Discard 2 cards; Special Summon up to 5 \"Labyrinth Explorer\" monsters with different names from your hand and/or Deck. During the End Phase: return all face-up \"Labyrinth Explorer\" monsters you control to the Deck. You cannot Summon, or activate cards or their effects, the turn you activate this card, except for \"Labyrinth Explorer\" cards, and cards that mention it.",
+      "chain_ask": [
+        "summon",
+        "attack",
+        "chain"
+      ]
+    },
+    {
+      "type": "Spell Card",
+      "race": "Quick-Play",
+      "folder": "Spells/Traps",
+      "id": 201000015,
+      "desc": "Fusion Summon 1 \"Labyrinth Explorer\" Fusion Monster from your Extra Deck, by returning Fusion Materials listed on it from your field to the hand. You can banish this card from your Graveyard; add a \"Labyrinth Explorer\" card, or 1 card that mentions it, from your Deck to you hand. You can only use one effect of \"Keep Fighting!\" per turn, and only once that turn.",
+      "name": "Keep Fighting!"
+    },
+    {
+      "type": "Trap Card",
+      "race": "Normal",
+      "folder": "Spells/Traps",
+      "id": 201000016,
+      "desc": "Remove TP Counters from your side of the field to activate one of the following effects:\n● 2 TP Counters; target 1 monster you control, it gains 700 ATK/DEF until the end of this turn.\n● 4 TP Counters; return 1 other card you control and 1 card your opponent controls to the hand.\n● 6 TP Counters; \"Labyrinth Explorer\" monsters you control can't be targeted or destroyed by your opponent's card effects this turn.\n● 8 TP Counters; Special Summon up to 2 \"Labyrinth Explorer\" monsters from your hand or Graveyard.",
+      "name": "Lively Labyrinth Scouting",
+      "strings": [
+        "Target 1 monster you control, it gains 700 ATK/DEF.",
+        "Return 1 other card you control and 1 card your opponent controls to the hand.",
+        "\"Labyrinth Explorer\" monsters you control can't be targeted or destroyed by your opponent's card effects this turn.",
+        "Special Summon up to 2 \"Labyrinth Explorer\" monsters from your hand or Graveyard."
+      ],
+      "chain_ask": [
+        "summon",
+        "attack",
+        "chain",
+        "standby",
+        "end_phase"
+      ]
+    },
+    {
+      "type": "Effect Monster",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 8,
+      "atk": 2500,
+      "defense": 2000,
+      "folder": "Monsters",
+      "id": 201000017,
+      "name": "FOE",
+      "desc": "Cannot be Normal Summoned/Set. Must first be Special Summoned in Attack Position (from your hand) to your opponent's field by Tributing 2 monsters they control. The controller of this card cannot Normal or Flip Summon monsters, and cannot declare an attack with other monsters. This card can attack twice during each Battle Phase and must attack, if able. During each of its controller's Standby Phases: This card gains 500 ATK. If this card is destroyed and sent from the field to the GY: Place up to 5 TP Counters on monsters you control, then you can Special Summon 1 \"Labyrinth Explorer\" monster from your hand, Deck or GY.",
+      "strings": [
+        "Summon Procedure",
+        "Standby Phase ATK/DEF gain",
+        "Reward",
+        "Place another TP Counter?",
+        "Special Summon an Explorer?"
+      ]
+    },
+    {
+      "type": "Trap Card",
+      "race": "Normal",
+      "folder": "Spells/Traps",
+      "id": 201000018,
+      "name": "Monsters Appeared!",
+      "desc": "Special Summon as many \"Mole Tokens\" (Beast/EARTH/Level 3/ATK 1600/DEF 1000) as possible (max. 4) to your opponent's field in Attack Position. Until your opponent's next End Phase, each time a \"Mole Token\" is destroyed by battle or card effect, except by this card's effect: Inflict 300 damage to your opponent, then you can place 1 TP Counter on a monster you control. During your opponent's next End Phase, destroy all \"Mole Tokens\" on the field.",
+      "strings": [
+        "Place a TP counter?"
+      ],
+      "chain_ask": [
+        "summon",
+        "attack",
+        "chain",
+        "standby",
+        "end_phase"
+      ]
+    },
+    {
+      "type": "Trap Card",
+      "race": "Continuous",
+      "folder": "Spells/Traps",
+      "id": 201000019,
+      "name": "Labyrinth Explorer's Routine",
+      "desc": "Once per turn, you can activate one of these effects:\n● Return 1 \"Labyrinth Explorer\" monster you control to the hand; add 1 \"Labyrinth Explorer\" card, or 1 card that mentions it, from your deck to your hand.\n● Discard 1 card; Special Summon 1 \"Labyrinth Explorer\" monster from your Graveyard.\n● Special Summon 1 'Labyrinth Explorer' Fusion Monster from your Extra Deck that was returned there this turn.\nYou can only use 1 \"Labyrinth Explorer's Routine\" effect per turn, and only once that turn.",
+      "strings": [
+        "Activate effect",
+        "Return 1 \"Labyrinth Explorer\" monster you control to your hand; add 1 \"Labyrinth Explorer\" card, or 1 card that mentions it, from your deck to your hand.",
+        "Discard 1 card; Special Summon 1 \"Labyrinth Explorer\" monster from your Graveyard.",
+        "Special Summon 1 'Labyrinth Explorer' Fusion Monster from your Extra Deck that was returned there this turn."
+      ]
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1900,
+      "defense": 1500,
+      "folder": "Monsters",
+      "id": 201000020,
+      "name": "Ragelope",
+      "desc": "An extremely aggressive horned monster whose uncontrollable fury gives it lethal strength. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Aqua",
+      "attribute": "WATER",
+      "level": 4,
+      "atk": 1300,
+      "defense": 2000,
+      "folder": "Monsters",
+      "id": 201000021,
+      "name": "Cutcrab",
+      "desc": "A crab that grew large off the forest's bounty. Its favorite meal is an unprepared adventurer. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1700,
+      "defense": 1400,
+      "folder": "Monsters",
+      "id": 201000022,
+      "name": "Warbull",
+      "desc": "A bull that attacks anything within sight. Its full-speed rush is something to be feared. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 6,
+      "atk": 2200,
+      "defense": 1900,
+      "folder": "Monsters",
+      "id": 201000023,
+      "name": "Armoth",
+      "desc": "An elephant whose tusks are so strong that a single strike is enough to fell most warriors. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Reptile",
+      "attribute": "EARTH",
+      "atk": 1500,
+      "defense": 1000,
+      "folder": "Monsters",
+      "id": 201000024,
+      "name": "Treefrog",
+      "level": 3,
+      "desc": "A large frog native to the forest. Adventurers with any experience should have no problems. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Insect",
+      "attribute": "EARTH",
+      "level": 3,
+      "atk": 1000,
+      "defense": 1900,
+      "folder": "Monsters",
+      "id": 201000025,
+      "name": "Clawbug",
+      "desc": "A bug whose shell is impervious to physical harm. Other forms of attack are recommended. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 3,
+      "atk": 1600,
+      "defense": 1000,
+      "folder": "Monsters",
+      "id": 201000026,
+      "name": "Mole",
+      "desc": "A mole which waits for its prey underground, then strikes with its sharp claws. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Reptile",
+      "attribute": "EARTH",
+      "atk": 2800,
+      "defense": 2100,
+      "folder": "Monsters",
+      "id": 201000027,
+      "name": "Muckdile",
+      "level": 7,
+      "desc": "This creature, which evolved in the forest, can swallow human-sized creatures in one gulp. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Insect",
+      "attribute": "WIND",
+      "level": 2,
+      "atk": 800,
+      "folder": "Monsters",
+      "id": 201000028,
+      "name": "Woodfly",
+      "defense": 700,
+      "desc": "Butterflies often seen at the forest entrance. Easy prey even for novice adventurers. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 4,
+      "atk": 1800,
+      "defense": 1100,
+      "folder": "Monsters",
+      "id": 201000029,
+      "name": "Sabremaw",
+      "desc": "A large beast that shreds adventurers with its sword-like teeth. "
+    },
+    {
+      "type": "Normal Monster",
+      "race": "Beast",
+      "attribute": "EARTH",
+      "level": 5,
+      "atk": 2100,
+      "defense": 1700,
+      "folder": "Monsters",
+      "id": 201000030,
+      "name": "Sloth",
+      "desc": "Though naturally docile, these muscular creatures deliver strong blows if forced to battle. "
+    }
+  ],
+  "archetypes": [
+    {
+      "name": "Labyrinth Explorer",
+      "code": "0xe0f"
+    }
+  ],
+  "_folders": [
+    "Spells/Traps"
+  ]
+}

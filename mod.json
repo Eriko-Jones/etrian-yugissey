@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "id": "etrian-yugissey",
+  "name": "Etrian Yugissey",
+  "version": "1.07",
+  "author": "Eriko",
+  "description": "Adds custom cards and relics themed around Etrian Odyssey ",
+  "icon": "icon.png",
+  "changelog": [
+    {
+      "version": "1.07",
+      "date": "2026-12-23",
+      "notes": [
+        "\"Muster your Party!\" nerfed",
+        "Adjusted the rarities of cards in Guildmaster's pack",
+        "\"FOE\" now blocks Flip Summons too, gives 1 more TP Counter and is able to Summon from your Deck when destroyed",
+        "Made the cursed relic less common"
+      ]
+    }
+  ]
+}
