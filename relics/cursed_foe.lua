@@ -8,7 +8,7 @@
 
 -- FOE's card ID in your mod.
 -- A wrong ID finds nothing, and the relic does nothing.
-local FOE_ID = 201000017
+local FOE_ID = 267319017
 local END_PHASE_DAMAGE = 1000
 
 -- 1. "At the start of your opponent's first Main Phase: Special Summon 1 FOE

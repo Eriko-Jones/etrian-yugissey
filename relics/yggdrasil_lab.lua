@@ -14,7 +14,7 @@
 -- the archetype (Archetypes > "New archetype..." in the Mod Maker).
 local SET_LABYRINTH_EXPLORER = 0xe0f
 -- FOE's card ID in your mod.
-local FOE_ID = 201000017
+local FOE_ID = 267319017
 local STAT_GAIN = 800
 local SUMMONS_PER_TURN = 2
 -- The game's own "Use this effect?" question, as relics made of blocks ask it.
